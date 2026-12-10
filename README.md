@@ -38,3 +38,5 @@ Install dependencies.
 
     mkdir -p reports
     python -m pytest -v --junitxml=reports/junit.xml
+## GitHub Webhook
+GitHub automatically notifies Jenkins when changes are pushed.
